@@ -1,18 +1,123 @@
-<h1 align="center">Hi 👋, I'm Thasiru Hanishka</h1>
-<h3 align="center">An undergraduate</h3>
+<!-- ========================= HEADER ========================= -->
 
-- 🌱 I’m currently learning **Java**
-
-- 💬 Ask me about **Java**
-
-- 📫 How to reach me **thasiruhanishka1@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Thasiru%20Hanishka&fontSize=55&fontColor=ffffff&animation=fadeIn"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1200&center=true&vCenter=true&width=900&lines=Information+Technology+Undergraduate;Java+Backend+Developer;Spring+Boot+Developer;Microservices+Enthusiast;Cybersecurity+Learner;Open+Source+Contributor;Always+Learning+New+Technologies"/>
+</p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/Thasiru Hanishka"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Thasiru Hanishka" /></a></p><br><br>
+---
+
+# 👋 Hello, I'm THasiru Hanishka 
+
+## 🚀 About Me
+
+🎓 Information Technology Undergraduate
+
+💻 Passionate Java Backend Developer
+
+🌱 Currently learning
+
+- Spring Boot
+- Spring Cloud
+- Docker
+- Kubernetes
+- Microservices
+- Cybersecurity
+
+❤️ Love building real-world software.
+
+---
+
+# 🚀 Tech Stack
+
+## Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js"/>
+</p>
+
+## Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind"/>
+</p>
+
+## Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
+</p>
+
+## Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres"/>
+</p>
+
+## Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea"/>
+</p>
+
+---
+
+# 🤖 Learning
+
+<p>
+
+<img src="https://img.shields.io/badge/Spring_Boot-Expert-success?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Microservices-Learning-blue?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Cybersecurity-HTB-success?style=for-the-badge">
+
+</p>
+
+---
+
+# 📂 Featured Projects
+
+| Project | Description | Tech |
+|----------|-------------|------|
+| 🛒 Microservices E-Commerce | Spring Cloud, Eureka, API Gateway | Java |
+
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/thasiru-hanishka-a3435b411/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BwR1XwReVQ5%2BBfZcxTp9tsg%3D%3D)">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
+</a>
+
+</p>
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg"/>
+
+
+
+</p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=gradient"/>
+</p>
